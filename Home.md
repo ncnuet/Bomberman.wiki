@@ -1,1 +1,1 @@
-Welcome to the Bomberman wiki!
+Welcome to the Bomberman wiki! Dam nhau di
